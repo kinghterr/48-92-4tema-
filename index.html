@@ -1,0 +1,205 @@
+<!-- Задание 1: Выбрать все абзацы внутри любого div -->
+<div>
+  <p>Текст абзаца 1</p>
+  <p>Текст абзаца 2</p>
+</div>
+<div>
+  <p>Текст абзаца 3</p>
+</div>
+<p>Не выбранный абзац</p>
+<style>
+div p {
+	color: blue;
+}
+</style>
+
+<!-- Задание 2: Все h2 внутри div -->
+<div>
+  <h2>Заголовок 1</h2>
+  <p>Параграф</p>
+</div>
+<div>
+  <h2>Заголовок 2</h2>
+</div>
+<h2>Не выбранный заголовок</h2>
+<style>
+div h2 {
+	color: green;
+}
+</style>
+
+<!-- Задание 3: Все абзацы из элемента с id="block" -->
+<div id="block">
+  <h2>Заголовок</h2>
+  <p>Абзац 1</p>
+  <p>Абзац 2</p>
+</div>
+<div>
+  <p>Не выбранный абзац</p>
+</div>
+<style>
+#block p {
+	color: purple;
+}
+</style>
+
+<!-- Задание 4: Все h2 из элемента с id="block" -->
+<div id="block">
+  <h2>Заголовок 1</h2>
+  <h2>Заголовок 2</h2>
+  <p>Параграф</p>
+</div>
+<div>
+  <h2>Не выбранный заголовок</h2>
+</div>
+<style>
+#block h2 {
+	font-weight: bold;
+}
+</style>
+
+<!-- Задание 5: Все элементы с классом bbb -->
+<div id="block">
+  <h2 class="bbb">Заголовок 1</h2>
+  <p class="bbb">Параграф</p>
+</div>
+<div class="bbb">Текст в div</div>
+<p class="bbb">Параграф вне блока</p>
+<style>
+.bbb {
+	color: orange;
+}
+</style>
+
+<!-- Задание 6: Все элементы с классом bbb внутри #block -->
+<div id="block">
+  <h2 class="bbb">Заголовок</h2>
+  <p class="bbb">Параграф</p>
+  <p>Не выбранный</p>
+</div>
+<div class="bbb">Не выбранный div</div>
+<style>
+#block .bbb {
+	background-color: lightblue;
+}
+</style>
+
+<!-- Задание 7: Все абзацы с классом bbb -->
+<div id="block">
+  <p class="bbb">Параграф 1</p>
+  <p>Параграф 2</p>
+</div>
+<p class="bbb">Параграф вне блока</p>
+<style>
+p.bbb {
+	font-style: italic;
+}
+</style>
+
+<!-- Задание 8: Все h2 с классом bbb -->
+<div id="block">
+  <h2 class="bbb">Заголовок</h2>
+</div>
+<h2 class="bbb">Заголовок вне блока</h2>
+<style>
+h2.bbb {
+	text-decoration: underline;
+}
+</style>
+
+<!-- Задание 9: Все абзацы с классом bbb внутри #block -->
+<div id="block">
+  <p class="bbb">Параграф 1</p>
+  <p>Не выбранный</p>
+  <p class="bbb">Параграф 2</p>
+</div>
+<p class="bbb">Параграф вне блока</p>
+<style>
+#block p.bbb {
+	color: brown;
+}
+</style>
+
+<!-- Задание 10: Все элементы с классом bbb и xxx -->
+<h2 class="bbb">Заголовок B</h2>
+<p class="bbb">Параграф B</p>
+<h2 class="xxx">Заголовок X</h2>
+<p class="xxx">Параграф X</p>
+<div class="bbb">Текст div</div>
+<style>
+.bbb, .xxx {
+	border: 1px solid black;
+}
+</style>
+
+<!-- Задание 11: Абзацы с классом bbb и h2 с классом xxx -->
+<p class="bbb">Параграф B</p>
+<h2 class="xxx">Заголовок X</h2>
+<style>
+p.bbb, h2.xxx {
+	background-color: lightgreen;
+}
+</style>
+
+<!-- Задание 12: Абзацы с классом bbb и xxx внутри #block -->
+<div id="block">
+  <p class="bbb">Параграф B</p>
+  <p class="xxx">Параграф X</p>
+</div>
+<style>
+#block p.bbb, #block p.xxx {
+	padding: 5px;
+}
+</style>
+
+<!-- Задание 13: Все элементы с классом fff -->
+<div class="fff">Div с классом fff</div>
+<h2 class="fff">Заголовок FFF</h2>
+<p class="fff">Параграф FFF</p>
+<style>
+.fff {
+	font-weight: bold;
+}
+</style>
+
+<!-- Задание 14: Все абзацы внутри элемента с классом fff -->
+<div class="fff">
+  <p>Абзац 1</p>
+  <p>Абзац 2</p>
+</div>
+<p class="fff">Параграф вне блока</p>
+<style>
+.fff p {
+	color: teal;
+}
+</style>
+
+<!-- Задание 15: Все абзацы с классом fff -->
+<p class="fff">Абзац FFF</p>
+<style>
+p.fff {
+	font-size: 18px;
+}
+</style>
+
+<!-- Задание 16: Все элементы с классом bbb внутри .fff -->
+<div class="fff">
+  <h2 class="bbb">Заголовок</h2>
+  <p class="bbb">Параграф</p>
+</div>
+<style>
+.fff .bbb {
+	background-color: pink;
+}
+</style>
+
+<!-- Задание 17: Все h2 с классом bbb внутри .fff -->
+<div class="fff">
+  <h2 class="bbb">Заголовок 1</h2>
+  <h2 class="bbb">Заголовок 2</h2>
+</div>
+<style>
+.fff h2.bbb {
+	border-bottom: 2px solid red;
+}
+</style>
